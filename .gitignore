@@ -1,0 +1,8 @@
+node_modules/
+.gradle/
+android/local.properties
+android/app/build/
+android/build/
+__pycache__/
+*.onnx
+*.pt

@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="D:\VesselDetector-2.4\android\vessel-inference"
+    name=":vessel-inference"
+    type="LIBRARY"
+    maven="VesselDetector:vessel-inference:unspecified"
+    agpVersion="8.8.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\PC\AppData\Local\Android\Sdk\platforms\android-35\android.jar;C:\Users\PC\AppData\Local\Android\Sdk\build-tools\35.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-35"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

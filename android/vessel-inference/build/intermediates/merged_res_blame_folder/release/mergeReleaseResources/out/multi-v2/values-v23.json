@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "br.edu.vesseldetector.inference.vessel-inference-mergeReleaseResources-21:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\PC\\.gradle\\caches\\8.13\\transforms\\62688cfdb3ec4cf881b93ee48b7cc58b\\transformed\\work-runtime-2.9.1\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "br.edu.vesseldetector.inference.vessel-inference-release-23:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\PC\\.gradle\\caches\\8.13\\transforms\\62688cfdb3ec4cf881b93ee48b7cc58b\\transformed\\work-runtime-2.9.1\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

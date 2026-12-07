@@ -1,0 +1,14 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml:1:1-13
+INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml:1:1-13
+	package
+		INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml
+uses-sdk
+INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml
+INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\VesselDetector-2.4\android\vessel-inference\src\main\AndroidManifest.xml

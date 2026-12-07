@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "br.edu.vesseldetector.inference.vessel-inference-release-23:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png",
+        "source": "br.edu.vesseldetector.inference.vessel-inference-core-1.9.0-16:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "br.edu.vesseldetector.inference.vessel-inference-release-23:/drawable-hdpi-v4/notification_bg_low_pressed.9.png",
+        "source": "br.edu.vesseldetector.inference.vessel-inference-core-1.9.0-16:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
+    },
+    {
+        "merged": "br.edu.vesseldetector.inference.vessel-inference-release-23:/drawable-hdpi-v4/notification_bg_low_normal.9.png",
+        "source": "br.edu.vesseldetector.inference.vessel-inference-core-1.9.0-16:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
+    },
+    {
+        "merged": "br.edu.vesseldetector.inference.vessel-inference-release-23:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png",
+        "source": "br.edu.vesseldetector.inference.vessel-inference-core-1.9.0-16:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
+    },
+    {
+        "merged": "br.edu.vesseldetector.inference.vessel-inference-release-23:/drawable-hdpi-v4/notification_bg_normal.9.png",
+        "source": "br.edu.vesseldetector.inference.vessel-inference-core-1.9.0-16:/drawable-hdpi-v4/notification_bg_normal.9.png"
+    }
+]

@@ -1,0 +1,14 @@
+apply plugin: "com.android.library"
+
+android {
+    namespace "br.edu.vesseldetector.inference"
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+    }
+}
+
+dependencies {
+    implementation("org.opencv:opencv:4.10.0")
+    implementation("com.google.ai.edge.litert:litert:2.3.0")
+}
